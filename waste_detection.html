@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Waste Detection | EcoVision AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="waste-body">
+
+    <nav>
+
+        <div class="logo">🌿 EcoVision AI</div>
+
+        <ul>
+            <li><a href="index.html">🏠 Home</a></li>
+        </ul>
+
+    </nav>
+
+
+    <section class="hero">
+
+        <h1>AI Waste Detection</h1>
+
+        <h3>Smart Vision Technology For A Cleaner Planet</h3>
+
+
+        <div class="ai-container">
+
+            <!-- Upload Card -->
+
+            <div class="ai-card">
+
+                <h2>♻ Upload Waste Image</h2>
+
+                <div class="upload-area">
+
+                    <input type="file" id="file" accept="image/*">
+
+                    <img id="preview" alt="Preview">
+
+                    <p>Upload or Drop Waste Image Here</p>
+
+                </div>
+
+                <button onclick="scanWaste()">
+                    🔍 Detect With AI
+                </button>
+
+            </div>
+
+
+
+            <!-- Result Card -->
+
+            <div class="result" id="result">
+
+                <h2>🤖 AI Analysis Report</h2>
+
+                <table class="result-table">
+
+                    <tr>
+                        <th>Property</th>
+                        <th>Result</th>
+                    </tr>
+
+                    <tr>
+                        <td>Waste Type</td>
+                        <td id="type">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Category</td>
+                        <td id="category">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>AI Confidence</td>
+                        <td id="confidence">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Recycling</td>
+                        <td id="recycling">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Environmental Impact</td>
+                        <td id="impact">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Solution</td>
+                        <td id="solution">-</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@1.7.4"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

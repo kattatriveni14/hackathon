@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Environmental Monitoring | EcoVision AI</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body class="monitor-body">
+
+
+<nav>
+
+<div class="logo">
+🌿 EcoVision AI
+</div>
+
+
+<ul>
+
+<li>
+<a href="index.html">
+🏠 Home
+</a>
+</li>
+
+</ul>
+
+
+</nav>
+
+
+
+<section class="monitor-hero">
+
+
+<h1>
+AI Environmental Monitoring
+</h1>
+
+
+<p>
+Smart Climate And Air Quality Analysis For A Sustainable Future
+</p>
+
+
+
+<div class="monitor-box">
+
+
+<h2>
+🌍 Enter Location
+</h2>
+
+
+<input 
+type="text"
+id="location"
+placeholder="Enter city or village name">
+
+
+<button onclick="checkEnvironment()">
+
+🔍 Analyze
+
+</button>
+
+
+
+<div class="environment-result">
+
+
+<h2>
+AI Environment Report
+</h2>
+
+
+<p>
+📍 Location :
+<span id="place">-</span>
+</p>
+
+
+<p>
+🌡 Temperature :
+<span id="temp">-</span>
+</p>
+
+
+<p>
+💧 Humidity :
+<span id="humidity">-</span>
+</p>
+
+
+<p>
+🌫 Air Quality :
+<span id="air">-</span>
+</p>
+
+
+<p>
+🌱 Status :
+<span id="status">-</span>
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+<script src="monitoring.js"></script>
+
+
+</body>
+
+</html>
